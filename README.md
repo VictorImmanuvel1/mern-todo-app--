@@ -1,1 +1,1 @@
-# mern-todo-app--
+MERN ToDo App – revising project (Day 1)
